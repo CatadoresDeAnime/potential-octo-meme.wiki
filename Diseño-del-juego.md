@@ -38,4 +38,6 @@ El dado estará disponible para lanzarse al iniciar el juego y cada **DICE_DELAY
 |-|-|
 |**x2**|Multiplica por dos la cantidad de la pieza activa|
 |**Tomar pieza**|Añade una pieza aleatoria a la mano del jugador (si ya tiene todas las piezas en su mano se sustituye por +100)|
-|**+10**|Suma diez a la cantidad de la pieza activa|
+|**+10%**|Suma un porcentage de diez a la cantidad de la pieza activa|
+|**-10%**|Resta un porcentage de diez a la cantidad de la pieza activa|
+|**Efecto random**|Aplica un efecto random al jugador (aumentar la velocidad de la piza, aumentar la velocidad de giro, etc...)|
